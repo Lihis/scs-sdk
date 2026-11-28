@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.7)
-project(SCS_SDK VERSION 1.16)
+project(SCS_SDK VERSION 1.17)
 
 set(SDK_SOURCES
     include/scs/scssdk.h
